@@ -1,0 +1,353 @@
+/* =====================
+   CSS VARIABLES
+===================== */
+
+:root{
+    --bg-color:#0f172a;
+    --card-bg:rgba(255,255,255,0.1);
+    --text-color:#ffffff;
+    --primary:#38bdf8;
+    --secondary:#8b5cf6;
+    --shadow:0 8px 32px rgba(0,0,0,0.3);
+}
+
+.light-mode{
+    --bg-color:#f8fafc;
+    --card-bg:#ffffff;
+    --text-color:#1e293b;
+    --primary:#2563eb;
+    --secondary:#7c3aed;
+}
+
+/* =====================
+   RESET
+===================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b,
+        #334155
+    );
+
+    color:var(--text-color);
+    min-height:100vh;
+}
+
+/* =====================
+   NAVBAR
+===================== */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 8%;
+}
+
+.logo{
+    font-size:1.8rem;
+    font-weight:bold;
+}
+
+.nav-links{
+    list-style:none;
+
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:var(--primary);
+}
+
+/* =====================
+   THEME BUTTON
+===================== */
+
+#theme-toggle{
+    background:var(--primary);
+    color:white;
+
+    border:none;
+
+    padding:10px 15px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+}
+
+/* =====================
+   HERO SECTION
+===================== */
+
+.hero{
+
+    min-height:80vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:40px;
+}
+
+.hero-content h1{
+
+    font-size:4rem;
+
+    margin-bottom:15px;
+}
+
+.hero-content h2{
+
+    font-size:1.5rem;
+
+    margin-bottom:15px;
+
+    color:var(--primary);
+}
+
+.hero-content p{
+
+    font-size:1.1rem;
+
+    margin-bottom:25px;
+}
+
+/* =====================
+   BUTTON
+===================== */
+
+.btn{
+
+    display:inline-block;
+
+    padding:14px 28px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    color:white;
+
+    background:
+    linear-gradient(
+        90deg,
+        var(--primary),
+        var(--secondary)
+    );
+
+    transition:.3s;
+}
+
+.btn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* =====================
+   GRID SECTION
+===================== */
+
+.skills,
+.projects{
+
+    padding:80px 8%;
+}
+
+.skills h2,
+.projects h2{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+    font-size:2rem;
+}
+
+.grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(
+        auto-fit,
+        minmax(250px,1fr)
+    );
+
+    gap:25px;
+}
+
+/* =====================
+   CARD
+===================== */
+
+.card{
+
+    background:var(--card-bg);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    text-align:center;
+
+    box-shadow:var(--shadow);
+
+    transition:.4s;
+}
+
+.card:hover{
+
+    transform:
+    translateY(-10px)
+    scale(1.03);
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,.4);
+}
+
+/* =====================
+   FORM
+===================== */
+
+form{
+
+    max-width:700px;
+
+    margin:auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+input,
+textarea{
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:1rem;
+}
+
+input:focus,
+textarea:focus{
+
+    outline:2px solid var(--primary);
+}
+
+button[type="submit"]{
+
+    background:var(--primary);
+
+    color:white;
+
+    border:none;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+}
+
+/* =====================
+   FOOTER
+===================== */
+
+footer{
+
+    text-align:center;
+
+    padding:30px;
+
+    margin-top:50px;
+}
+
+/* =====================
+   TABLET
+===================== */
+
+@media(max-width:768px){
+
+.navbar{
+
+    flex-direction:column;
+
+    gap:15px;
+}
+
+.hero-content h1{
+
+    font-size:2.5rem;
+}
+
+.hero-content h2{
+
+    font-size:1.2rem;
+}
+
+}
+
+/* =====================
+   MOBILE
+===================== */
+
+@media(max-width:480px){
+
+.nav-links{
+
+    flex-direction:column;
+
+    text-align:center;
+}
+
+.hero-content h1{
+
+    font-size:2rem;
+}
+
+.hero-content p{
+
+    font-size:.95rem;
+}
+
+}
